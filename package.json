@@ -1,0 +1,19 @@
+{
+  "name": "openai-image-remote-mcp",
+  "version": "1.0.0",
+  "description": "Remote MCP server for OpenAI image generation",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.29.0",
+    "express": "latest",
+    "openai": "latest",
+    "zod": "latest"
+  }
+}
